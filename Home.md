@@ -1,0 +1,8 @@
+# TEAM MEMBERS
+
+|Sl.No|Name|USN No|
+|-----|----|------|
+|1|Prasanna Sulibhavi|01FE19BCS101|
+|2|Leelaprasad|01FE19BCS100|
+|3|Apoorva Bansode|01FE19BCS123|
+
