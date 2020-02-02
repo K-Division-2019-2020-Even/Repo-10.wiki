@@ -79,15 +79,15 @@ Table 3: Information about cost
 
 |Sl. No|Component|Price * Units Required|
 |------|---------|----------------------|
-|1|Geared 12V Stepper Motor|250x2
-|2|SG90 Servo motor|400x1
+|1|Geared 12V Stepper Motor|500x2
+|2|SG90 Servo motor|150x1
 |3|Arduino Uno R3|450x1
-|4|Half size breadBoard|300x1
-|5|Pulleys|200x1
-|6|Batteries|260x1
+|4|Half size breadBoard|150x1
+|5|Pulleys|400x1
+|6|Batteries|250x1
 |7|Pencil+ Marker + Pen +….|50x1
-|8|Male male jumpers|290x1
-||Total|3540|
+|8|Male male jumpers|100x1
+||Total|2550|
 
 References:
 
